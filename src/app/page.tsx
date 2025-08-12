@@ -1,3 +1,5 @@
+import { IconDisplay } from '@/components/icon-display';
+
 export default function Home() {
-  return <></>;
+  return <IconDisplay />;
 }
