@@ -26,7 +26,7 @@ export const iconMap: Record<string, IconNode> = {
   Monitor, Moon, MoreHorizontal, Move, Music, Navigation, Package, Paperclip, PauseCircle, PenTool, Phone, PieChart,
   PlayCircle, Plus, Pocket, Power, Printer, RefreshCw, Repeat, Rewind, RotateCw, Rss, Save, Scissors, Search, Send,
   Server, Settings, Share2, Shield, ShoppingBag, ShoppingCart, Shuffle, Sidebar, Slash, Smartphone, Smile, Speaker,
-  Star, Sun, Sunrise, Sunset, Tablet, Tag, Target, Terminal, Thermometer, ThumbsUp, ToggleLeft, Wrench, Trash2,
+  Star, Sun, Sunrise, Sunset, Tablet, Tag, Target, Terminal, Thermometer, ThumbsUp, ToggleLeft, Trash2,
   TrendingUp, Truck, Tv, Twitter, Type, Umbrella, Unlock, Upload, User, UserPlus, Users, Video, Voicemail, Volume2,
-  Watch, Wifi, Wind, X, Youtube, Zap, ZoomIn, ZoomOut
+  Watch, Wifi, Wind, Wrench, X, Youtube, Zap, ZoomIn, ZoomOut
 };
