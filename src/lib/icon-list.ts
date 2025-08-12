@@ -146,7 +146,6 @@ export const iconList: IconData[] = [
     { name: "Thermometer", tags: ["temperature", "weather", "fever"], category: "Weather" },
     { name: "ThumbsUp", tags: ["like", "approve", "agree"], category: "Communication" },
     { name: "ToggleLeft", tags: ["switch", "on", "off"], category: "User Interface" },
-    { name: "Wrench", tags: ["settings", "tool", "options"], category: "Objects" },
     { name: "Trash2", tags: ["delete", "remove", "garbage"], category: "User Interface" },
     { name: "TrendingUp", tags: ["analytics", "chart", "growth"], category: "Finance" },
     { name: "Truck", tags: ["delivery", "shipping", "transport"], category: "Business" },
@@ -165,9 +164,12 @@ export const iconList: IconData[] = [
     { name: "Watch", tags: ["time", "device", "smartwatch"], category: "Objects" },
     { name: "Wifi", tags: ["internet", "connection", "wireless"], category: "Communication" },
     { name: "Wind", tags: ["weather", "breeze", "air"], category: "Weather" },
+    { name: "Wrench", tags: ["settings", "tool", "options"], category: "Objects" },
     { name: "X", tags: ["close", "delete", "remove"], category: "User Interface" },
     { name: "Youtube", tags: ["video", "stream", "media"], category: "Media" },
     { name: "Zap", tags: ["lightning", "flash", "power"], category: "User Interface" },
     { name: "ZoomIn", tags: ["magnify", "enlarge", "increase"], category: "User Interface" },
     { name: "ZoomOut", tags: ["shrink", "decrease", "unzoom"], category: "User Interface" }
 ];
+
+    

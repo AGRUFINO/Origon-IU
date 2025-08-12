@@ -30,3 +30,5 @@ export const iconMap: Record<string, IconNode> = {
   TrendingUp, Truck, Tv, Twitter, Type, Umbrella, Unlock, Upload, User, UserPlus, Users, Video, Voicemail, Volume2,
   Watch, Wifi, Wind, Wrench, X, Youtube, Zap, ZoomIn, ZoomOut
 };
+
+    

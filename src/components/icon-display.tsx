@@ -245,7 +245,7 @@ export function IconDisplay() {
            <Tooltip>
             <TooltipTrigger asChild>
               <Button variant="ghost" size="icon" className="h-7 w-7" onClick={(e) => { e.stopPropagation(); toggleFavorite(icon.name); }}>
-                <Heart className={cn("h-4 w-4", favorites.has(icon.name) ? "fill-red-500 text-red-500" : "text-muted-foreground")} />
+                <Heart className={cn("h-4 w-4", favorites.has(icon.name) ? "fill-destructive text-destructive" : "text-muted-foreground")} />
               </Button>
             </TooltipTrigger>
             <TooltipContent>Favorite</TooltipContent>
@@ -420,3 +420,5 @@ export function IconDisplay() {
     </div>
   );
 }
+
+    
