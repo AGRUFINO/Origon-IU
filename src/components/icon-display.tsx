@@ -32,11 +32,11 @@ import {
   Copy,
   Download,
   Heart,
-  Search as SearchIcon,
+  Search,
   X,
   Code,
-  ImageIcon,
-} from "lucide-react";
+  Image as ImageIcon,
+} from "@opendex-origon/icons";
 import { CustomizableIcon } from "./customizable-icon";
 import { ColorPicker } from "./color-picker";
 import { Logo } from "./logo";
@@ -224,7 +224,7 @@ export function IconDisplay() {
           "group relative flex aspect-square flex-col items-center justify-center p-2 transition-all duration-200 ease-in-out hover:shadow-lg",
           selectedIcons.has(icon.name)
             ? "ring-2 ring-accent ring-offset-2 ring-offset-background"
-            : "hover:-translate-y-1"
+            : "hover: -translate-y-1"
         )}
         style={{ backgroundColor: controls.showBg ? controls.bgColor : undefined }}
         onClick={() => handleSelectIcon(icon.name)}
@@ -265,7 +265,7 @@ export function IconDisplay() {
           <Logo />
         </div>
         <div className="relative w-full max-w-sm">
-          <SearchIcon className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
+          <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
           <Input
             placeholder="Search icons..."
             className="pl-9"

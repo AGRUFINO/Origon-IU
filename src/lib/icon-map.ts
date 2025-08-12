@@ -11,8 +11,8 @@ import {
   Server, Settings, Share2, Shield, ShoppingBag, ShoppingCart, Shuffle, Sidebar, Slash, Smartphone, Smile, Speaker,
   Star, Sun, Sunrise, Sunset, Tablet, Tag, Target, Terminal, Thermometer, ThumbsUp, ToggleLeft, Wrench, Trash2,
   TrendingUp, Truck, Tv, Twitter, Type, Umbrella, Unlock, Upload, User, UserPlus, Users, Video, Voicemail, Volume2,
-  Watch, Wifi, Wind, X, Youtube, Zap, ZoomIn, ZoomOut
-} from 'lucide-react';
+  Watch, Wifi, Wind, X, Youtube, Zap, ZoomIn, ZoomOut, Tool
+} from '@opendex-origon/icons';
 import type { IconNode } from './types';
 
 export const iconMap: Record<string, IconNode> = {
@@ -28,5 +28,5 @@ export const iconMap: Record<string, IconNode> = {
   Server, Settings, Share2, Shield, ShoppingBag, ShoppingCart, Shuffle, Sidebar, Slash, Smartphone, Smile, Speaker,
   Star, Sun, Sunrise, Sunset, Tablet, Tag, Target, Terminal, Thermometer, ThumbsUp, ToggleLeft, Wrench, Trash2,
   TrendingUp, Truck, Tv, Twitter, Type, Umbrella, Unlock, Upload, User, UserPlus, Users, Video, Voicemail, Volume2,
-  Watch, Wifi, Wind, X, Youtube, Zap, ZoomIn, ZoomOut
+  Watch, Wifi, Wind, X, Youtube, Zap, ZoomIn, ZoomOut, Tool
 };

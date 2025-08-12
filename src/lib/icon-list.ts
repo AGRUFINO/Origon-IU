@@ -146,7 +146,7 @@ export const iconList: IconData[] = [
     { name: "Thermometer", tags: ["temperature", "weather", "fever"], category: "Weather" },
     { name: "ThumbsUp", tags: ["like", "approve", "agree"], category: "Communication" },
     { name: "ToggleLeft", tags: ["switch", "on", "off"], category: "User Interface" },
-    { name: "Wrench", tags: ["settings", "tool", "options"], category: "Objects" },
+    { name: "Tool", tags: ["settings", "wrench", "options"], category: "Objects" },
     { name: "Trash2", tags: ["delete", "remove", "garbage"], category: "User Interface" },
     { name: "TrendingUp", tags: ["analytics", "chart", "growth"], category: "Finance" },
     { name: "Truck", tags: ["delivery", "shipping", "transport"], category: "Business" },
