@@ -278,7 +278,7 @@ export function IconDisplay() {
           <Tooltip>
             <TooltipTrigger asChild>
                 <Button variant={showFavorites ? "secondary" : "ghost"} size="icon" onClick={() => setShowFavorites(!showFavorites)}>
-                    <Heart />
+                    <Heart className="h-4 w-4" />
                 </Button>
             </TooltipTrigger>
             <TooltipContent>
