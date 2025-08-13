@@ -87,8 +87,6 @@ export const iconList: IconData[] = [
     { name: "List", tags: ["items", "todo", "checklist"], category: "User Interface" },
     { name: "Loader", tags: ["spinner", "loading", "wait"], category: "User Interface" },
     { name: "Lock", tags: ["security", "password", "private"], category: "User Interface" },
-    { name: "LogIn", tags: ["sign in", "enter", "access"], category: "User Interface" },
-    { name: "LogOut", tags: ["sign out", "exit", "leave"], category: "User Interface" },
     { name: "Mail", tags: ["email", "message", "envelope"], category: "Communication" },
     { name: "Map", tags: ["location", "directions", "navigation"], category: "Navigation" },
     { name: "MapPin", tags: ["location", "marker", "address"], category: "Navigation" },
@@ -171,5 +169,3 @@ export const iconList: IconData[] = [
     { name: "ZoomIn", tags: ["magnify", "enlarge", "increase"], category: "User Interface" },
     { name: "ZoomOut", tags: ["shrink", "decrease", "unzoom"], category: "User Interface" }
 ];
-
-    
